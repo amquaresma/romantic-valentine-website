@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Você ❤️ Happy Valentine's Day</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Montserrat:wght@200;300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Animated Hearts Background -->
+    <div class="hearts-bg" id="heartsBg"></div>
+
+    <!-- Language Toggle -->
+    <div class="lang-toggle">
+        <button class="lang-btn active" onclick="setLanguage('pt')">PT</button>
+        <button class="lang-btn" onclick="setLanguage('en')">EN</button>
+    </div>
+
+    <!-- Floating Button -->
+    <button class="floating-btn" onclick="scrollToTop()" title="Voltar ao topo">💖</button>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>Amor</h1>
+            <div class="subtitle" lang="pt">💝 Feliz Dia dos Namorados 💝</div>
+            <div class="subtitle" lang="en">💝 Happy Valentine's Day 💝</div>
+        </div>
+
+        <!-- Main Card -->
+        <div class="card">
+            <div class="card-content">
+                <!-- Message Section -->
+                <div class="message">
+                    <h2 lang="pt">Para Você, Amor</h2>
+                    <h2 lang="en">For You, My Love</h2>
+                    
+                    <div class="declaration" lang="pt">
+                        Você ilumina minha vida de uma forma que palavras não conseguem descrever. 
+                        Cada momento ao seu lado é um presente precioso, cada sorriso seu é a razão do meu dia. 
+                        Você não é apenas meu amor, você é meu <strong>melhor amigo</strong>, minha <strong>inspiração</strong>, 
+                        minha <strong>felicidade</strong>. Neste Dia dos Namorados, quero que saiba que meu coração bate 
+                        mais forte quando estou com você. Te amo hoje, amanhã e para sempre! ❤️
+                    </div>
+
+                    <div class="declaration" lang="en">
+                        You light up my life in ways words cannot describe. 
+                        Every moment with you is a precious gift, every smile of yours is the reason for my day. 
+                        You are not just my love, you are my <strong>best friend</strong>, my <strong>inspiration</strong>, 
+                        my <strong>happiness</strong>. On this Valentine's Day, I want you to know that my heart beats 
+                        stronger when I'm with you. I love you today, tomorrow, and forever! ❤️
+                    </div>
+                </div>
+
+                <!-- Interactive Hearts -->
+                <div class="interactive-hearts">
+                    <button class="heart-btn" onclick="addHeart(this)">💖</button>
+                    <button class="heart-btn" onclick="addHeart(this)">💝</button>
+                    <button class="heart-btn" onclick="addHeart(this)">💗</button>
+                    <button class="heart-btn" onclick="addHeart(this)">💓</button>
+                </div>
+
+                <!-- Counter -->
+                <div class="counter">
+                    <div lang="pt">
+                        Corações enviados: <span id="heartCount">0</span>
+                    </div>
+                    <div lang="en">
+                        Hearts sent: <span id="heartCount2">0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Spotify Playlist -->
+        <div class="card">
+            <div class="card-content memory-section">
+                <h2 class="section-title" lang="pt">Nossa Trilha Sonora 🎵</h2>
+                <h2 class="section-title" lang="en">Our Soundtrack 🎵</h2>
+                
+                <div style="margin-top: 30px; border-radius: 12px; overflow: hidden;">
+                    <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/4pAiTHuH7jTf33DkTzS6Wo?utm_source=generator&theme=0" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+
+        <!-- Qualities I Love -->
+        <div class="card">
+            <div class="card-content memory-section">
+                <h2 class="section-title" lang="pt">O Que Eu Mais Admiro</h2>
+                <h2 class="section-title" lang="en">What I Admire Most</h2>
+                
+                <div class="memory-grid">
+                    <div class="memory-card">
+                        <span class="memory-icon">🌟</span>
+                        <p class="memory-text" lang="pt">Sua força e determinação me inspiram todos os dias</p>
+                        <p class="memory-text" lang="en">Your strength and determination inspire me every day</p>
+                    </div>
+                    <div class="memory-card">
+                        <span class="memory-icon">💫</span>
+                        <p class="memory-text" lang="pt">Sua gentileza torna o mundo um lugar melhor</p>
+                        <p class="memory-text" lang="en">Your kindness makes the world a better place</p>
+                    </div>
+                    <div class="memory-card">
+                        <span class="memory-icon">🎨</span>
+                        <p class="memory-text" lang="pt">Sua criatividade e paixão são contagiantes</p>
+                        <p class="memory-text" lang="en">Your creativity and passion are contagious</p>
+                    </div>
+                    <div class="memory-card">
+                        <span class="memory-icon">✨</span>
+                        <p class="memory-text" lang="pt">Sua autenticidade é o que te torna única</p>
+                        <p class="memory-text" lang="en">Your authenticity is what makes you unique</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Reasons Why I Love You -->
+        <div class="card">
+            <div class="card-content reasons-section">
+                <h2 class="section-title" lang="pt">Por Que Te Amo</h2>
+                <h2 class="section-title" lang="en">Why I Love You</h2>
+                
+                <div class="reasons-list">
+                    <div class="reason-item">
+                        <span class="reason-number">1</span>
+                        <span class="reason-text" lang="pt">Seu sorriso ilumina até os dias mais sombrios</span>
+                        <span class="reason-text" lang="en">Your smile brightens even the darkest days</span>
+                    </div>
+                    <div class="reason-item">
+                        <span class="reason-number">2</span>
+                        <span class="reason-text" lang="pt">Você me faz querer ser uma pessoa melhor a cada dia</span>
+                        <span class="reason-text" lang="en">You make me want to be a better person every day</span>
+                    </div>
+                    <div class="reason-item">
+                        <span class="reason-number">3</span>
+                        <span class="reason-text" lang="pt">Seu jeito único de ver o mundo me inspira</span>
+                        <span class="reason-text" lang="en">Your unique way of seeing the world inspires me</span>
+                    </div>
+                    <div class="reason-item">
+                        <span class="reason-number">4</span>
+                        <span class="reason-text" lang="pt">Com você, me sinto completamente em casa</span>
+                        <span class="reason-text" lang="en">With you, I feel completely at home</span>
+                    </div>
+                    <div class="reason-item">
+                        <span class="reason-number">5</span>
+                        <span class="reason-text" lang="pt">Você é meu sonho que se tornou realidade</span>
+                        <span class="reason-text" lang="en">You are my dream come true</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Secret Message -->
+        <div class="card">
+            <div class="card-content secret-message">
+                <h2 class="section-title" lang="pt">Mensagem Secreta 💌</h2>
+                <h2 class="section-title" lang="en">Secret Message 💌</h2>
+                
+                <div class="secret-box" onclick="revealSecret(this)">
+                    <div class="lock-icon">🔒</div>
+                    <p class="secret-text" lang="pt">Clique para revelar uma mensagem especial...</p>
+                    <p class="secret-text" lang="en">Click to reveal a special message...</p>
+                    <p class="secret-content" lang="pt">
+                        "Você é a razão pela qual acredito em almas gêmeas. 
+                        Cada batida do meu coração sussurra seu nome. 
+                        Te amar é a coisa mais fácil e mais certa que já fiz na vida. 
+                        Você é meu para sempre. 💕"
+                    </p>
+                    <p class="secret-content" lang="en">
+                        "You are the reason I believe in soulmates. 
+                        Every beat of my heart whispers your name. 
+                        Loving you is the easiest and most certain thing I've ever done. 
+                        You are my forever. 💕"
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Love Meter -->
+        <div class="card">
+            <div class="card-content love-meter-section">
+                <h2 class="section-title" lang="pt">Medidor de Amor</h2>
+                <h2 class="section-title" lang="en">Love Meter</h2>
+                
+                <div class="meter-container">
+                    <div class="meter-bar">
+                        <div class="meter-fill"></div>
+                    </div>
+                    <div class="meter-label" lang="pt">∞ Amor Infinito ∞</div>
+                    <div class="meter-label" lang="en">∞ Infinite Love ∞</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Interactive Question -->
+        <div class="card">
+            <div class="card-content">
+                <h2 class="section-title" lang="pt">Você Aceita Ser Meu Amor? 💍</h2>
+                <h2 class="section-title" lang="en">Will You Be My Valentine? 💍</h2>
+                
+                <div class="question-container">
+                    <div class="buttons-container">
+                        <button class="answer-btn yes-btn" onclick="answerYes()">
+                            <span lang="pt">SIM! ❤️</span>
+                            <span lang="en">YES! ❤️</span>
+                        </button>
+                        <button class="answer-btn no-btn" id="noBtn" onclick="moveNoButton()">
+                            <span lang="pt">Não</span>
+                            <span lang="en">No</span>
+                        </button>
+                    </div>
+                    <div class="response-message" id="responseMessage"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Interactive Card Creator -->
+        <div class="card">
+            <div class="card-content">
+                <h2 class="section-title" lang="pt">Crie Sua Própria Mensagem 💌</h2>
+                <h2 class="section-title" lang="en">Create Your Own Message 💌</h2>
+                
+                <div class="message-creator">
+                    <textarea 
+                        class="message-input" 
+                        id="customMessage" 
+                        rows="4" 
+                        placeholder="Digite sua mensagem de amor aqui... / Type your love message here..."
+                    ></textarea>
+                    <button class="create-btn" onclick="createCustomCard()">
+                        <span lang="pt">✨ Criar Cartão</span>
+                        <span lang="en">✨ Create Card</span>
+                    </button>
+                    <div class="custom-card-display" id="customCardDisplay"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Message -->
+        <div class="footer-message" lang="pt">
+            "Com você, todo dia é Dia dos Namorados" 💕
+        </div>
+        <div class="footer-message" lang="en">
+            "With you, every day is Valentine's Day" 💕
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
