@@ -139,4 +139,4 @@ Este site é perfeito para:
 
 ---
 
-Feito com 💖 | [Seu Nome/GitHub](https://github.com/seu-usuario)
+
